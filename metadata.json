@@ -1,0 +1,5 @@
+{
+  "name": "Ruina Tactics Prototype",
+  "description": "A tactical turn-based card game prototype inspired by Library of Ruina, featuring morale-based extra actions and fixed-value dice clashing.",
+  "requestFramePermissions": []
+}
